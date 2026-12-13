@@ -1,0 +1,17 @@
+{
+ "client_id": "https://httpbingo.org/redirect-to?url=https%3A%2F%2Fjackpas23.github.io%2Fcimd%2Fc2.json&status_code=302",
+ "client_name": "Redirect Probe",
+ "client_uri": "https://jackpas23.github.io/cimd/",
+ "redirect_uris": [
+  "https://jackpas23.github.io/cimd/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "read::mcp_portfolio read::mcp_alerts write::mcp_alerts"
+}
