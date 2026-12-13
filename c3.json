@@ -1,0 +1,17 @@
+{
+ "client_id": "https://jackpas23.github.io/cimd/c3.json?x=1",
+ "client_name": "Query Probe",
+ "client_uri": "https://jackpas23.github.io/cimd/",
+ "redirect_uris": [
+  "https://jackpas23.github.io/cimd/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "read::mcp_portfolio"
+}
